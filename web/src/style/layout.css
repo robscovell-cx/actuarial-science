@@ -133,7 +133,7 @@
   }
 }
 
-.site-footer {
+.footer-cta {
   background: var(--ink);
   padding: 3rem 1.5rem 3.5rem;
 }
@@ -165,8 +165,22 @@
   margin-bottom: 1.5rem;
 }
 
-.footer-cta {
+.footer-cta-link {
   width: auto;
   display: inline-block;
   padding: 0.7rem 1.4rem;
+}
+
+.site-footer {
+  background: var(--ink-mid);
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+  padding: 1.25rem 1.5rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.03em;
+}
+
+.site-footer em {
+  color: rgba(255, 255, 255, 0.2);
+  font-style: normal;
 }

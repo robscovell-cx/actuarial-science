@@ -51,21 +51,25 @@ document.querySelector('#app').innerHTML = `
       </div>
     </section>
   </main>
-  <footer class="site-footer">
+  <section class="footer-cta">
     <div class="footer-inner">
-      <p class="footer-eyebrow">Built by Aletheia Consulting</p>
-      <h2 class="footer-headline">This is the kind of problem we like.</h2>
+      <p class="footer-eyebrow">Get in touch</p>
+      <h2 class="footer-headline">Start with a conversation.</h2>
       <p class="footer-copy">
         Layers is a from-scratch JavaScript port of a production Rust Monte Carlo
-        engine, validated line-by-line against the original. It's a sample of the
-        correctness-critical simulation and data engineering we do at Aletheia
-        Consulting — across insurance, finance, or any domain where the model
-        has to be right.
+        engine, validated line-by-line against the original — the kind of
+        correctness-critical work Aletheia Consulting takes on for data pipeline
+        and systems problems other engineers have stepped back from. Describe
+        yours briefly and we'll tell you directly whether it's something we can
+        help with.
       </p>
-      <a class="btn-gold footer-cta" href="mailto:info@aletheia-consulting.co.uk?subject=Simulation%20engineering%20enquiry">
-        Talk to us — info@aletheia-consulting.co.uk
+      <a class="btn-gold footer-cta-link" href="mailto:info@aletheia-consulting.co.uk?subject=Simulation%20engineering%20enquiry">
+        info@aletheia-consulting.co.uk
       </a>
     </div>
+  </section>
+  <footer class="site-footer">
+    &copy; 2026 Aletheia Consulting &nbsp;<em>&mdash;</em>&nbsp; ἀλήθεια
   </footer>
 `
 
