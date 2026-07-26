@@ -1,0 +1,20 @@
+{
+  "simulation_config": {
+    "iterations": 100000,
+    "seed": 42
+  },
+  "distributions": {
+    "frequency": { "type": "poisson", "params": { "lambda": 2.5 } },
+    "severity": { "type": "lognormal", "params": { "mu": 11.5, "sigma": 1.2 } }
+  },
+  "contracts": [
+    { "id": "RI_1", "type": "QuotaShare", "share": 0.20 },
+    { "id": "RI_2", "type": "RiskXOL", "attachment": 1000000, "limit": 4000000 },
+    { "id": "RI_3", "type": "AggregateXOL", "attachment": 5000000, "limit": 10000000 }
+  ],
+  "inuring_matrix": [
+    [0, 0, 0],
+    [1, 0, 0],
+    [1, 1, 0]
+  ]
+}

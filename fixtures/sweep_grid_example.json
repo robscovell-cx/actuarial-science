@@ -1,0 +1,15 @@
+[
+  { "label": "base", "contract_overrides": [], "inuring_overrides": [] },
+  {
+    "label": "higher_ri2_attachment",
+    "contract_overrides": [
+      { "contract_index": 1, "attachment": 2000000.0 }
+    ],
+    "inuring_overrides": []
+  },
+  {
+    "label": "no_ri3_inures_from_ri2",
+    "contract_overrides": [],
+    "inuring_overrides": [[[2, 1], 0]]
+  }
+]
