@@ -1,2 +1,4 @@
 /target
 /output
+/web/node_modules
+/web/dist
