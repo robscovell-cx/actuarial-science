@@ -9,6 +9,10 @@ Drag the frequency/severity sliders, build a chain of Quota Share / Risk XOL
 gross vs net loss distributions, VaR/TVaR, and a Monte Carlo convergence
 chart all update live.
 
+Built and maintained by [Aletheia Consulting](https://aletheia-consulting.co.uk)
+as a demonstration of simulation/data engineering depth, alongside its role as
+an actuarial teaching tool.
+
 ## Develop
 
 ```bash

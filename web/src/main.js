@@ -17,8 +17,13 @@ import { debounce } from './util.js'
 
 document.querySelector('#app').innerHTML = `
   <header class="site-header">
-    <a class="brand" href="#">Layer<em>s</em></a>
-    <span class="eyebrow">A Reinsurance Lab</span>
+    <div class="brand-group">
+      <a class="brand" href="#">Layer<em>s</em></a>
+      <span class="eyebrow">A Reinsurance Lab</span>
+    </div>
+    <a class="attribution" href="https://aletheia-consulting.co.uk" target="_blank" rel="noopener">
+      Built by Aletheia Consulting
+    </a>
   </header>
   <main class="workspace">
     <section class="panel" id="control-rail">
@@ -46,6 +51,22 @@ document.querySelector('#app').innerHTML = `
       </div>
     </section>
   </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-eyebrow">Built by Aletheia Consulting</p>
+      <h2 class="footer-headline">This is the kind of problem we like.</h2>
+      <p class="footer-copy">
+        Layers is a from-scratch JavaScript port of a production Rust Monte Carlo
+        engine, validated line-by-line against the original. It's a sample of the
+        correctness-critical simulation and data engineering we do at Aletheia
+        Consulting — across insurance, finance, or any domain where the model
+        has to be right.
+      </p>
+      <a class="btn-gold footer-cta" href="mailto:info@aletheia-consulting.co.uk?subject=Simulation%20engineering%20enquiry">
+        Talk to us — info@aletheia-consulting.co.uk
+      </a>
+    </div>
+  </footer>
 `
 
 initTooltips()

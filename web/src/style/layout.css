@@ -34,6 +34,13 @@
   user-select: none;
 }
 
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  z-index: 1;
+}
+
 .brand {
   font-family: var(--serif);
   color: var(--white);
@@ -54,6 +61,27 @@
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.55);
   z-index: 1;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  text-decoration: none;
+  z-index: 1;
+  transition: color 0.15s;
+}
+
+.attribution:hover,
+.attribution:focus-visible {
+  color: var(--gold);
+}
+
+@media (max-width: 720px) {
+  .attribution {
+    display: none;
+  }
 }
 
 .workspace {
@@ -103,4 +131,42 @@
   .panel--stage {
     min-height: 420px;
   }
+}
+
+.site-footer {
+  background: var(--ink);
+  padding: 3rem 1.5rem 3.5rem;
+}
+
+.footer-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+}
+
+.footer-headline {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 0.9rem;
+}
+
+.footer-copy {
+  font-size: 0.9375rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.footer-cta {
+  width: auto;
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
 }
